@@ -1,9 +1,9 @@
 {
-  "alerted_index": 15,
+  "alerted_index": 16,
   "consecutive_failures": 0,
   "failure_alerted": false,
-  "last_price": "859.14",
-  "last_published": "2026-12-23 20:40:49",
+  "last_price": "857.98",
+  "last_published": "2026-12-24 11:08:30",
   "step": "2",
   "threshold": "890"
 }
